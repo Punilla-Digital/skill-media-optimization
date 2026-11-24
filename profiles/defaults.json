@@ -1,0 +1,10 @@
+{
+  "hero-desktop": {"mode": "video", "format": "mp4", "width": 1920, "height": 1080, "fps": 24, "quality": 24, "mute": true},
+  "hero-mobile": {"mode": "video", "format": "mp4", "width": 720, "height": 1280, "fps": 24, "quality": 25, "mute": true},
+  "hero-image": {"mode": "image", "format": "webp", "width": 1920, "quality": 82},
+  "gallery": {"mode": "image", "format": "webp", "width": 1440, "quality": 80},
+  "thumbnail": {"mode": "image", "format": "webp", "width": 480, "height": 480, "quality": 78},
+  "content-video": {"mode": "video", "format": "mp4", "width": 1920, "height": 1080, "quality": 22},
+  "social-video": {"mode": "video", "format": "mp4", "width": 1080, "height": 1920, "fps": 30, "quality": 21, "pad": true},
+  "social-image": {"mode": "image", "format": "jpeg", "width": 1080, "height": 1350, "quality": 3}
+}
