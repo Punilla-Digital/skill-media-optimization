@@ -1,4 +1,4 @@
-# media-optimization 1.0.0
+# media-optimization 1.0.1
 
 Skill y CLI local para inventariar y preparar imágenes y videos para web, aplicaciones, redes y producción audiovisual.
 
@@ -67,3 +67,17 @@ python3 /ruta/a/skill-creator/scripts/quick_validate.py .
 ```
 
 Las pruebas generan y limpian sus propios archivos sintéticos dentro del repositorio. El validador requiere el entorno de `skill-creator`.
+
+## Instalación desde una revisión etiquetada
+
+Desde el clon, verificá el commit con `git rev-parse v1.0.1^{commit}` y exportá la etiqueta en una carpeta nueva.
+
+```bash
+dest="$HOME/.agents/skills/media-optimization"
+mkdir -p "$(dirname "$dest")" && mkdir "$dest" &&
+  git archive v1.0.1 | tar -xf - -C "$dest"
+```
+
+Consultá el [changelog](CHANGELOG.md) para el historial de versiones.
+
+Conservá los originales en su carpeta y escribí las variantes en otra. Para validar el flujo usá `python3 -B -m unittest discover -s tests -v`, que genera medios sintéticos y comprueba la preservación de los destinos.

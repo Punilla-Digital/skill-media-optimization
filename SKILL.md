@@ -2,7 +2,7 @@
 name: media-optimization
 description: Inventariar y optimizar imágenes y videos locales con FFmpeg y FFprobe para sitios estáticos, aplicaciones, redes sociales y entregas audiovisuales. Usar para estimar tamaños, crear variantes, comprimir, encuadrar o generar portadas a partir de material ya disponible.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Media Optimization
